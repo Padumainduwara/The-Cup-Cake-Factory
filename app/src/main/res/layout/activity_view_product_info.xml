@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UIPackage.ViewProductInfoActivity">
+
+    2
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="564dp"
+        android:layout_height="851dp"
+        android:src="@drawable/ikk"
+        tools:layout_editor_absoluteX="-98dp"
+        tools:layout_editor_absoluteY="-60dp" />
+
+    <EditText
+        android:id="@+id/txt_VP_Qty"
+        android:layout_width="275dp"
+        android:layout_height="52dp"
+        android:background="@color/design_default_color_background"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.648" />
+
+    <EditText
+        android:id="@+id/txt_VP_Price"
+        android:layout_width="275dp"
+        android:layout_height="46dp"
+        android:background="@color/design_default_color_background"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.543" />
+
+    <EditText
+        android:id="@+id/txt_VP_CategoryId"
+        android:layout_width="273dp"
+        android:layout_height="46dp"
+        android:background="@color/design_default_color_background"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.492"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.443" />
+
+    <EditText
+        android:id="@+id/txt_VP_ProductId"
+        android:layout_width="271dp"
+        android:layout_height="49dp"
+        android:layout_marginBottom="508dp"
+        android:background="@color/design_default_color_background"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.485"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/txt_VP_ProductName"
+        android:layout_width="272dp"
+        android:layout_height="46dp"
+        android:layout_marginBottom="444dp"
+        android:background="@color/design_default_color_background"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.489"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
